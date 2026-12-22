@@ -124,14 +124,14 @@ exclude = []
 
 [[block]]
 target = ".pre-commit-config.yaml"
-repos = ["public/host", "public/blackbird"]
+repos = ["public/host", "public/blackbird", "public/t1"]
 place = "end"
 
 [[block.fragment]]
 generator = "odw-check"
 
 # The visual-output hooks (RFC 0021), for a repository that declares outputs. They ship in tools v0.2.0; a
-# repository joins this block's repos at the v0.2.0 pin rollout (t1 first).
+# repository that tracks an outputs.toml joins this block's repos with its v0.2.0 pin (t1 first, 2026-12-22).
 [[block.fragment]]
 template = "pre-commit/outputs"
 when_tracked = ["outputs.toml"]
