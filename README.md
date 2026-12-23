@@ -25,9 +25,13 @@ scripts/bootstrap.sh            # run again to install pre-commit in every clone
 
 [`owners.tsv`](owners.tsv) says who owns each public repository (a repository path glob, optionally a path inside it, and GitHub owners). `odapkit sync` generates every public repository's `.github/CODEOWNERS` from it; edit `owners.tsv`, never a `CODEOWNERS` file.
 
+## Specifications
+
+[`docs/specs/`](docs/specs/) holds the specifications that span every repository: the [Rust crate architecture](docs/specs/rust-crate-architecture.md).
+
 ## Accepted RFCs
 
-The workspace root has no `docs/`, so it records here the outcome of each accepted [RFC](https://github.com/opendap-project/rfcs) that changes it.
+The workspace root records here the outcome of each accepted [RFC](https://github.com/opendap-project/rfcs) that changes it.
 
 - [RFC 0003](https://github.com/opendap-project/rfcs/blob/main/text/0003-blackbird-os.md): the operating system is Blackbird OS; its repository `blackbird-os` is cloned at `public/blackbird-os`.
 - [RFC 0005](https://github.com/opendap-project/rfcs/blob/main/text/0005-blackbird-ui.md): the design system repository is `blackbird-ui`, cloned at `public/blackbird-ui`.
