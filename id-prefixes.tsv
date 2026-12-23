@@ -20,7 +20,7 @@ PLIB	public/libs/parts/docs/requirements
 PWR	public/hats/concepts/powerbank/docs/requirements	
 RAD	public/hats/radio/docs/requirements	
 REC	public/hats/concepts/recorder/docs/requirements	
-SYS	public/blackbird/system/docs/requirements	
+SYS	public/blackbird/docs/requirements	
 T1	public/t1/product/docs/requirements	
 TK	public/host/cli/docs/requirements	new ids
 TK	public/tools/docs/requirements	legacy ids only, never extended (the tools root's one file since HL-71)
