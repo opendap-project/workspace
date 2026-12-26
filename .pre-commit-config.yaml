@@ -27,8 +27,8 @@ repos:
   - repo: local
     hooks:
       - id: templates-in-sync
-        name: Shared boilerplate matches the templates (odapkit sync --check)
-        entry: odapkit sync --check
+        name: Shared boilerplate matches the templates (odw sync --check)
+        entry: odw sync --check
         language: system
         pass_filenames: false
         always_run: true

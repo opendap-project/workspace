@@ -19,11 +19,11 @@ scripts/bootstrap.sh            # run again to install pre-commit in every clone
 
 ## Templates
 
-[`templates/`](templates/) holds the boilerplate every repository shares (agent settings and rules, lint configuration); `odapkit sync --check` reports copies that drifted and `odapkit sync --apply` repairs them.
+[`templates/`](templates/) holds the boilerplate every repository shares (agent settings and rules, lint configuration); `odw sync --check` reports copies that drifted and `odw sync --apply` repairs them.
 
 ## Ownership
 
-[`owners.tsv`](owners.tsv) says who owns each public repository (a repository path glob, optionally a path inside it, and GitHub owners). `odapkit sync` generates every public repository's `.github/CODEOWNERS` from it; edit `owners.tsv`, never a `CODEOWNERS` file.
+[`owners.tsv`](owners.tsv) says who owns each public repository (a repository path glob, optionally a path inside it, and GitHub owners). `odw sync` generates every public repository's `.github/CODEOWNERS` from it; edit `owners.tsv`, never a `CODEOWNERS` file.
 
 ## Specifications
 
