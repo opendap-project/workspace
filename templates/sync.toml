@@ -1,5 +1,5 @@
 # Shared boilerplate: each [[file]] is copied verbatim into the repositories it applies to.
-# odapkit sync --check reports drift; odapkit sync --apply repairs it. Spec: tools host/docs/specs/workspace-sync.md.
+# odw sync --check reports drift; odw sync --apply repairs it. Spec: tools workspace/docs/specs/workspace-sync.md.
 schema = "opendap.sync/v1"
 
 [[file]]
