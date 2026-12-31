@@ -147,3 +147,8 @@ names = [".gitignore", ".gitattributes", "REUSE.toml", ".pre-commit-config.yaml"
 repos = ["public/t1"]
 paths = ["board/studies/**/.gitignore"]
 reason = "each study ignores its own generated runs next to the script that writes them (studies are self-contained)"
+
+[[nested.allow]]
+repos = ["public/*"]
+paths = ["**/tests/fixtures/**"]
+reason = "test fixtures model whole repositories, their root config included"
