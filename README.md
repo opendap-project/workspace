@@ -42,6 +42,7 @@ The workspace root records here the outcome of each accepted [RFC](https://githu
 - [RFC 0007](https://github.com/opendap-project/rfcs/blob/main/text/0007-virtual-devices.md): the virtual devices are the `blackbird` root's `emulator/` folder.
 - [RFC 0008](https://github.com/opendap-project/rfcs/blob/main/text/0008-repository-restructure.md): a tool finds another repository through `repos.tsv` or `ODAP_<REPOSITORY>_DIR`; its grouping by audience and domain gave way to RFC 0017's roots.
 - [RFC 0016](https://github.com/opendap-project/rfcs/blob/main/text/0016-outdoor-hat.md): the outdoor HAT is the `hats` root's `outdoor/` folder.
+- [RFC 0021](https://github.com/opendap-project/rfcs/blob/main/text/0021-committed-visual-outputs.md): the templates roll out the visual-output hooks (`pre-commit/outputs`) and the `.gitattributes` fragment for outputs (`gitattributes/outputs`) to each repository that tracks an `outputs.toml`.
 - [RFC 0017](https://github.com/opendap-project/rfcs/blob/main/text/0017-naming-and-topology.md): the workspace keeps its name and is the `workspace` root; the public repositories are the roots `repos.tsv` lists (`blackbird`, `host`, `hats`, `libs`, `t1`, `tools`, with `rfcs`, `claude-plugins` and `.github`), each cut from its former repositories.
 
 ## License
