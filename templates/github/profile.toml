@@ -29,6 +29,11 @@ area = "Desktop and CLI"
 summary = "What runs on the user's computer: the `opendap` command-line tool, for advanced users and package developers, and OpenDAP Desktop, the desktop app (Rust)"
 
 [[repository]]
+name = "devkit"
+area = "Developer Kit"
+summary = "The OpenDAP Developer Kit, for developers who build on OpenDAP: project templates (a HAT, a distribution based on Blackbird OS), developer guides and the release manifest"
+
+[[repository]]
 name = "tools"
 area = "Developer Toolkit"
 summary = "Maintainers' tools, one folder per domain, reached through `odw`: host setup; image, sysroot, cross-build and deploy; fab packages, CAD exports, part data and the component export contract; verification from simulations and captured samples; shared pre-commit hooks"

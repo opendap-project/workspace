@@ -55,6 +55,11 @@ path = "public/host"
 repository = "opendap-project/host"
 visibility = "public"
 
+[[repository]]
+path = "public/devkit"
+repository = "opendap-project/devkit"
+visibility = "public"
+
 # Repositories merged into today's roots by RFC 0017 (Naming and topology, §2), under the names accepted RFCs still
 # use: the former name, and the folder that holds its content now. A former repository split across a root maps to
 # the root. odw docs rfc-status reads them.
