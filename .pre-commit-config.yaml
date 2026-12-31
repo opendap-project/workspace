@@ -26,6 +26,18 @@ repos:
       - id: requirement-ids
   - repo: local
     hooks:
+      - id: workspace-manifest
+        name: The workspace manifest is valid and repos.tsv is generated from it (odw manifest check)
+        entry: odw manifest check
+        language: system
+        pass_filenames: false
+        files: ^(manifest\.toml|repos\.tsv)$
+      - id: bootstrap-test
+        name: scripts/bootstrap.sh bootstraps a scratch workspace from local remotes (scripts/tests/test_bootstrap.py)
+        entry: python3 scripts/tests/test_bootstrap.py
+        language: system
+        pass_filenames: false
+        files: ^(scripts/|manifest\.toml$)
       - id: templates-in-sync
         name: Shared boilerplate matches the templates (odw sync --check)
         entry: odw sync --check

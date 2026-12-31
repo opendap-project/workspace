@@ -1,0 +1,180 @@
+# The OpenDAP workspace manifest (opendap.workspace-manifest/v1): the public repositories that form the workspace,
+# the private overlay, and the repositories RFC 0017 merged into a root. odw init clones what it lists, odw update
+# and odw status follow the clones, and every maintainer tool finds the other repositories through it.
+# Spec: tools workspace/docs/specs/workspace-manifest.md. repos.tsv beside it is generated from it (odw manifest
+# render) for the readers that have not moved yet; edit this file, never repos.tsv.
+schema = "opendap.workspace-manifest/v1"
+
+# The private overlay: cloned by whoever can reach it. It lists the private repositories in its own manifest.
+[overlay]
+path = "private/workspace-private"
+repository = "opendap-project/workspace-private"
+
+[[repository]]
+path = "public/.github"
+repository = "opendap-project/.github"
+visibility = "public"
+
+[[repository]]
+path = "public/claude-plugins"
+repository = "opendap-project/claude-plugins"
+visibility = "public"
+
+[[repository]]
+path = "public/hats"
+repository = "opendap-project/hats"
+visibility = "public"
+
+[[repository]]
+path = "public/libs"
+repository = "opendap-project/libs"
+visibility = "public"
+
+[[repository]]
+path = "public/blackbird"
+repository = "opendap-project/blackbird"
+visibility = "public"
+
+[[repository]]
+path = "public/rfcs"
+repository = "opendap-project/rfcs"
+visibility = "public"
+
+[[repository]]
+path = "public/t1"
+repository = "opendap-project/t1"
+visibility = "public"
+
+[[repository]]
+path = "public/tools"
+repository = "opendap-project/tools"
+visibility = "public"
+
+[[repository]]
+path = "public/host"
+repository = "opendap-project/host"
+visibility = "public"
+
+# Repositories merged into today's roots by RFC 0017 (Naming and topology, §2), under the names accepted RFCs still
+# use: the former name, and the folder that holds its content now. A former repository split across a root maps to
+# the root. odw docs rfc-status reads them.
+
+[[former]]
+name = "blackbird-os"
+path = "public/blackbird/os"
+
+[[former]]
+name = "system"
+path = "public/blackbird"
+
+[[former]]
+name = "blackbird-ui"
+path = "public/blackbird/ui"
+
+[[former]]
+name = "virtual-devices"
+path = "public/blackbird/emulator"
+
+[[former]]
+name = "board"
+path = "public/t1/board"
+
+[[former]]
+name = "case"
+path = "public/t1/case"
+
+[[former]]
+name = "faceplate-touch"
+path = "public/t1/faceplates/touch"
+
+[[former]]
+name = "faceplate-classic"
+path = "public/t1/faceplates/classic"
+
+[[former]]
+name = "faceplate-cassette"
+path = "public/t1/faceplates/cassette"
+
+[[former]]
+name = "hat-standard"
+path = "public/hats/standard"
+
+[[former]]
+name = "hat-camera"
+path = "public/hats/camera"
+
+[[former]]
+name = "hat-radio"
+path = "public/hats/radio"
+
+[[former]]
+name = "hat-outdoor"
+path = "public/hats/outdoor"
+
+[[former]]
+name = "hat-nas"
+path = "public/hats/concepts/nas"
+
+[[former]]
+name = "hat-oscilloscope"
+path = "public/hats/concepts/oscilloscope"
+
+[[former]]
+name = "hat-powerbank"
+path = "public/hats/concepts/powerbank"
+
+[[former]]
+name = "hat-recorder"
+path = "public/hats/concepts/recorder"
+
+[[former]]
+name = "hat-vna"
+path = "public/hats/concepts/vna"
+
+[[former]]
+name = "kicad-lib"
+path = "public/libs/kicad"
+
+[[former]]
+name = "parts-lib"
+path = "public/libs/parts"
+
+[[former]]
+name = "freecad-lib"
+path = "public/libs/freecad"
+
+[[former]]
+name = "blender-lib"
+path = "public/libs/blender"
+
+[[former]]
+name = "toolkit-host"
+path = "public/tools"
+
+[[former]]
+name = "toolkit-image"
+path = "public/tools"
+
+[[former]]
+name = "toolkit-hardware"
+path = "public/tools"
+
+[[former]]
+name = "toolkit-verify"
+path = "public/tools"
+
+[[former]]
+name = "toolkit-hooks"
+path = "public/tools"
+
+[[former]]
+name = "toolkit-cli"
+path = "public/host/cli"
+
+[[former]]
+name = "cli"
+path = "public/host/cli"
+
+[[former]]
+name = "desktop"
+path = "public/host/desktop"
