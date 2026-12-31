@@ -38,6 +38,12 @@ repos:
         language: system
         pass_filenames: false
         files: ^(scripts/|manifest\.toml$)
+      - id: brand-goldens
+        name: The project brand's marks byte-identical to what the pinned engine draws (assets/brand/test_goldens.py)
+        entry: python3 -m unittest assets/brand/test_goldens.py
+        language: system
+        pass_filenames: false
+        files: ^assets/brand/
       - id: templates-in-sync
         name: Shared boilerplate matches the templates (odw sync --check)
         entry: odw sync --check

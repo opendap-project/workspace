@@ -31,6 +31,10 @@ The `[[former]]` tables of [`manifest.toml`](manifest.toml) map each repository 
 
 [`owners.tsv`](owners.tsv) says who owns each public repository (a repository path glob, optionally a path inside it, and GitHub owners). `odw sync` generates every public repository's `.github/CODEOWNERS` from it; edit `owners.tsv`, never a `CODEOWNERS` file.
 
+## Brand
+
+[`assets/brand/`](assets/brand/README.md) holds the OpenDAP project brand: the mark, the wordmark and the vertical lockup in every colour, the construction drawing, the avatar and the rules for using them. Its generator draws them with Blackbird UI's brand engine and tokens, read from Blackbird's pinned export.
+
 ## Specifications
 
 [`docs/specs/`](docs/specs/) holds the specifications that span every repository: the [Rust crate architecture](docs/specs/rust-crate-architecture.md).
@@ -53,6 +57,7 @@ This repository follows the [REUSE](https://reuse.software) layout: license text
 
 - Default (docs): **Creative Commons Attribution-ShareAlike 4.0** (`CC-BY-SA-4.0`)
 - `scripts/`: **GNU GPL v3.0 or later** (`GPL-3.0-or-later`)
+- `assets/brand/`: the brand assets under **Creative Commons Attribution-ShareAlike 4.0** (`CC-BY-SA-4.0`); their generator and tests, `assets/brand/*.py`, under **GNU GPL v3.0 or later** (`GPL-3.0-or-later`)
 - `templates/`: **MIT** (`MIT`)
 
 Copyright © 2026 The OpenDAP Project.

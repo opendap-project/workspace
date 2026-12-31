@@ -1,0 +1,7 @@
+# The OpenDAP project brand as a consumer (component export contract:
+# https://github.com/opendap-project/tools/blob/main/core/docs/specs/component-export.md, rule 2):
+# blackbird's ui export, whose brand engine (export/brand/engine) and design tokens (export/tokens)
+# generate.py imports. Found with `odw component export blackbird ui --consumer assets/brand`.
+
+[consumes]
+blackbird = "v0.2.0"

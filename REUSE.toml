@@ -24,3 +24,11 @@ path = "templates/github/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 The OpenDAP Project"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# The OpenDAP project brand (D-BRAND): the assets are CC-BY-SA-4.0 (the default above); their generator
+# and its tests are GPL-3.0-or-later.
+[[annotations]]
+path = "assets/brand/*.py"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 The OpenDAP Project"
+SPDX-License-Identifier = "GPL-3.0-or-later"
