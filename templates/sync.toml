@@ -136,3 +136,14 @@ generator = "odw-check"
 template = "pre-commit/outputs"
 when_tracked = ["outputs.toml"]
 when_tracked_except = ["**/tests/fixtures/**", "**/fixtures/**"]
+
+# ---- Root config once per root (HL-32): a per-folder copy is drift; --apply never moves one ----
+
+[nested]
+repos = ["public/*"]
+names = [".gitignore", ".gitattributes", "REUSE.toml", ".pre-commit-config.yaml", ".claude/"]
+
+[[nested.allow]]
+repos = ["public/t1"]
+paths = ["board/studies/**/.gitignore"]
+reason = "each study ignores its own generated runs next to the script that writes them (studies are self-contained)"
