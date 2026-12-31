@@ -51,14 +51,15 @@ if [ ! -x "$tools/workspace/bin/odw-init" ]; then
   [ -n "${ODAP_TOOLS_DIR:-}" ] && fail tools.not_found "ODAP_TOOLS_DIR ($ODAP_TOOLS_DIR) holds no workspace/bin/odw-init" \
     "unset ODAP_TOOLS_DIR"
   url="$(printf '%s' "${ODAP_GIT_BASE:-https://github.com/}" | sed 's#/*$##')/$tools_repo.git"
+  shown="$(printf '%s' "$url" | sed 's#://[^/]*@#://#')"  # what is printed: never a user or password
   if [ -n "$dry_run" ]; then
     # Nothing to plan with until tools is here: say so, and what would come first.
-    echo "bootstrap.sh: would clone $url into $tools_path, then run odw init" >&2
+    echo "bootstrap.sh: would clone $shown into $tools_path, then run odw init" >&2
     if [ -n "$json" ]; then
       ws="$(pwd | sed 's/\\/\\\\/g; s/"/\\"/g')"
       printf '{"schema":"opendap.workspace-clones/v1","command":"init","workspace":"%s","dry_run":true,"items":[' "$ws"
       printf '{"path":"%s","repository":"%s","visibility":"public","status":"would-clone","detail":"%s"}]}\n' \
-        "$tools_path" "$tools_repo" "$url"
+        "$tools_path" "$tools_repo" "$shown"
     fi
     exit 0
   fi
@@ -66,8 +67,8 @@ if [ ! -x "$tools/workspace/bin/odw-init" ]; then
     fail tools.occupied "$tools_path exists and is not a tools clone" "mv $tools_path $tools_path.old"
   fi
   mkdir -p "$(dirname "$tools_path")"
-  git clone -q --recurse-submodules "$url" "$tools_path" ||
-    { echo "bootstrap.sh: error tools.clone_failed: git clone $url failed" >&2; exit 1; }
+  git clone -q --recurse-submodules "$url" "$tools_path" 2>/dev/null ||
+    { echo "bootstrap.sh: error tools.clone_failed: git clone $shown failed" >&2; exit 1; }
   echo "bootstrap.sh: cloned $tools_repo into $tools_path" >&2
 fi
 

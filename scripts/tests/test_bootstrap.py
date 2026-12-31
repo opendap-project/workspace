@@ -104,7 +104,7 @@ class Bootstrap(unittest.TestCase):
     def run_shim(self, *args, **extra):
         return subprocess.run(["sh", str(self.ws / "scripts" / "bootstrap.sh"), *args], capture_output=True,
                               text=True, stdin=subprocess.DEVNULL, timeout=180,
-                              env=env(ODAP_GIT_BASE=self.base.as_uri(), **extra))
+                              env=env(**{"ODAP_GIT_BASE": self.base.as_uri(), **extra}))
 
     def report(self, r):
         self.assertEqual(r.returncode, 0, r.stderr)
@@ -138,6 +138,15 @@ class Bootstrap(unittest.TestCase):
         r = self.run_shim("--dry-run", "--json")
         self.assertEqual(self.report(r), {"public/tools": "would-clone"})
         self.assertFalse((self.ws / "public").exists())
+
+    def test_credentials_in_the_remote_base_are_never_printed(self):
+        base = "https://user:s3cret@127.0.0.1:9/"  # a closed port: the clone fails at once
+        for args in (("--dry-run", "--json"), ("--json",)):
+            r = self.run_shim(*args, ODAP_GIT_BASE=base)
+            self.assertNotIn("s3cret", r.stdout + r.stderr)
+            self.assertIn("https://127.0.0.1:9/example-org/tools.git", r.stdout + r.stderr)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("error tools.clone_failed", r.stderr)
 
     def test_an_existing_tools_checkout_is_used(self):
         r = self.run_shim("--public-only", "--dry-run", "--json", ODAP_TOOLS_DIR=str(TOOLS))
