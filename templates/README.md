@@ -12,4 +12,6 @@ The boilerplate every OpenDAP repository shares, kept once. [`sync.toml`](sync.t
 | `sync.toml` `[[block]]` for `.pre-commit-config.yaml`, `pre-commit/outputs` | The managed block at the end of the pre-commit configuration of each listed repository: the odw check hooks rendered from its `check.toml` files (generator `odw-check`, tools [workspace sync](https://github.com/opendap-project/tools/blob/main/workspace/docs/specs/workspace-sync.md#odw-check-hooks)), and the visual-output hooks of [RFC 0021](https://github.com/opendap-project/rfcs/blob/main/text/0021-committed-visual-outputs.md) where the repository tracks an `outputs.toml` |
 | `claude/contributor` | The managed block after the title and first paragraph of each public repository's `CLAUDE.md`: the link to the contributor guide |
 
-`.pre-commit-config.yaml` profiles and `REUSE.toml` from a licensing policy follow.
+[`licensing.toml`](licensing.toml) is the license policy as data (`opendap.licensing/v1`): the contributor guide's "Licensing" rule in words, `odw license check` holds each repository's `REUSE.toml` to it and `odw license policy` prints it ([licensing check](https://github.com/opendap-project/tools/blob/main/workspace/docs/specs/license.md)). It is read, not copied.
+
+`.pre-commit-config.yaml` profiles and `REUSE.toml` skeletons generated from the policy follow.
