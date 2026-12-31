@@ -21,6 +21,10 @@ scripts/bootstrap.sh            # run again to install pre-commit in every clone
 
 [`templates/`](templates/) holds the boilerplate every repository shares (agent settings and rules, lint configuration); `odw sync --check` reports copies that drifted and `odw sync --apply` repairs them.
 
+## Former repositories
+
+[`former-repos.tsv`](former-repos.tsv) maps each repository that [RFC 0017](https://github.com/opendap-project/rfcs/blob/main/text/0017-naming-and-topology.md) merged into a root to the folder that holds its content now (`hat-standard` to `public/hats/standard`). Accepted RFCs keep the names they were accepted with; `odw docs rfc-status` reads this table to find where each of them is recorded.
+
 ## Ownership
 
 [`owners.tsv`](owners.tsv) says who owns each public repository (a repository path glob, optionally a path inside it, and GitHub owners). `odw sync` generates every public repository's `.github/CODEOWNERS` from it; edit `owners.tsv`, never a `CODEOWNERS` file.
