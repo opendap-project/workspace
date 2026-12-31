@@ -14,4 +14,6 @@ The boilerplate every OpenDAP repository shares, kept once. [`sync.toml`](sync.t
 
 [`licensing.toml`](licensing.toml) is the license policy as data (`opendap.licensing/v1`): the contributor guide's "Licensing" rule in words, `odw license check` holds each repository's `REUSE.toml` to it and `odw license policy` prints it ([licensing check](https://github.com/opendap-project/tools/blob/main/workspace/docs/specs/license.md)). It is read, not copied.
 
+An overlay of the workspace may carry its own `templates/sync.toml` for the boilerplate only its repositories share; `odw sync` applies it to the repositories that overlay lists and nowhere else, and takes the shared templates from this folder ([overlay template sets](https://github.com/opendap-project/tools/blob/main/workspace/docs/specs/workspace-sync.md#overlay-template-sets)).
+
 `.pre-commit-config.yaml` profiles and `REUSE.toml` skeletons generated from the policy follow.
