@@ -17,3 +17,10 @@ path = "templates/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 The OpenDAP Project"
 SPDX-License-Identifier = "MIT"
+
+# The organisation profile's prose and rows: documentation, rendered into .github's CC-BY-SA-4.0 profile.
+[[annotations]]
+path = "templates/github/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 The OpenDAP Project"
+SPDX-License-Identifier = "CC-BY-SA-4.0"

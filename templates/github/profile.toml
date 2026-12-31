@@ -1,0 +1,49 @@
+# The rows of the organisation profile's repository table, in the order the profile shows them
+# (public/.github/profile/README.md, rendered by odw sync, generator `profile`, from profile.md.in beside this file).
+# The workspace manifest decides which repositories exist and where they live on GitHub: every public repository it
+# lists has a row here or is named in `omit`, and every row names a repository of the manifest. `area` is the
+# group a row opens; a row with the same area as the one before it shows an empty cell.
+schema = "opendap.github-profile/v1"
+
+# The profile's own repository: the profile describes the others.
+omit = [".github"]
+
+[[repository]]
+name = "t1"
+area = "The T1"
+summary = "The OpenDAP T1, one folder per component: product requirements, integration and assembly (`product/`), the main board (`board/`), the rigid mechanics (`case/`) and the faceplates (`faceplates/`: touch, the default; cassette; classic)"
+
+[[repository]]
+name = "rfcs"
+area = "Process"
+summary = "Proposals for cross-repository and interface changes"
+
+[[repository]]
+name = "blackbird"
+area = "Software"
+summary = "Blackbird OS, the device platform of OpenDAP: the OS image, system software in Rust, Blackbird UI and the virtual devices"
+
+[[repository]]
+name = "host"
+area = "Desktop and CLI"
+summary = "What runs on the user's computer: the `opendap` command-line tool, for advanced users and package developers, and OpenDAP Desktop, the desktop app (Rust)"
+
+[[repository]]
+name = "tools"
+area = "Developer Toolkit"
+summary = "Maintainers' tools, one folder per domain, reached through `odw`: host setup; image, sysroot, cross-build and deploy; fab packages, CAD exports, part data and the component export contract; verification from simulations and captured samples; shared pre-commit hooks"
+
+[[repository]]
+name = "claude-plugins"
+area = "Developer Toolkit"
+summary = "Contributor skills and a commit-check hook for working in OpenDAP repositories"
+
+[[repository]]
+name = "libs"
+area = "Libraries"
+summary = "Shared design libraries, one folder per tool: KiCad symbols, footprints, 3D models and fab design rules; per-part records and the manifest of datasheets and vendor models; FreeCAD mechanical parts; Blender materials, models and scenes"
+
+[[repository]]
+name = "hats"
+area = "HATs"
+summary = "The OpenDAP HAT Standard for accessory developers and the OpenDAP HATs, one folder each: radio (SDR based on HackRF Pro), camera (action camera) and outdoor (satellite messaging, GNSS, LoRa mesh) in design; HUB, NAS, oscilloscope, powerbank, recorder, VNA and Wired as concepts"

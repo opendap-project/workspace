@@ -1,0 +1,41 @@
+# OpenDAP
+
+![OpenDAP T1 concept art: the T1 in graphite with its orange Action button and silver keys, playing "You Only Live Once" by The Strokes on Blackbird OS. Concept art, not a real device.](concept.png)
+
+OpenDAP is an Open Source, Open Hardware Digital Audio Player (DAP) that runs entirely on Linux. It is also a general-purpose Linux device: accessory **HATs**, mounted on its back, turn it into other tools.
+
+Every part is open: schematics, PCBs, mechanics, operating system, SDK and tooling. You can study it, repair it, modify it and build on it.
+
+## Status
+
+OpenDAP is in **early open development**. Requirements, architecture decisions, the bill of materials and a virtual T1 for software work are public; hardware prototypes are not built yet. Everything here is work in progress and changes as the design is validated.
+
+## Platform
+
+| Part | What it is |
+|---|---|
+| **OpenDAP T1** | The first DAP, with interchangeable front **faceplates** |
+| **Blackbird OS** | The operating system and software experience of the T1, built on Debian |
+| **OpenDAP HATs** | Accessories mounted on the back that extend what the device can do, on an open standard |
+| **OpenDAP Desktop** | The desktop app for everything you can do with an OpenDAP, from casual use to advanced use |
+| **`opendap` CLI** | The command-line tool for advanced users and package developers |
+| **OpenDAP Developer Toolkit** | The maintainers' tools to build, verify and manufacture OpenDAP, reached through one command, `odw` |
+
+The T1 will come in two editions built from the same design: a **DIY edition** you assemble yourself and a **Commercial edition**, assembled and tested. They differ in manufacturing, assembly and testing, not in the platform.
+
+## Repositories
+
+<!-- odw:repositories -->
+
+Faceplates are interchangeable front modules; HATs are accessories mounted on the back. A HAT concept carries its concept art and requirements only.
+
+## Licensing
+
+<!-- odw:licensing -->
+
+Every repository follows the [REUSE](https://reuse.software) layout, so each file's license is machine-readable.
+
+## Conventions
+
+- Everything in the repositories is written in English.
+- Each repository keeps its confirmed context in `docs/`: requirements first, then Architecture Decision Records (ADRs) for decisions already taken.
