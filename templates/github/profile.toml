@@ -30,7 +30,7 @@ summary = "What runs on the user's computer: the `opendap` command-line tool, fo
 
 [[repository]]
 name = "devkit"
-area = "Developer Kit"
+area = "Developers"
 summary = "The OpenDAP Developer Kit, for developers who build on OpenDAP: project templates (a HAT, a distribution based on Blackbird OS), developer guides and the release manifest"
 
 [[repository]]
